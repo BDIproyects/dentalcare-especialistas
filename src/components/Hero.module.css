@@ -1,0 +1,64 @@
+.hero {
+  background-image: url('https://odontologiaperu.com/wp-content/uploads/2025/01/Andrea-contreras-clinical-dental.webp');
+  
+  background-size: cover; /* Cubre todo el espacio */
+  background-position: center; /* Centra la imagen */
+  background-repeat: no-repeat; /* No se repite */
+  position: relative; /* Necesario para el overlay */
+  padding: 100px 0; /* Más espacio vertical */
+  text-align: center;
+  color: #fff; /* Aseguramos que el texto sea blanco */
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Capa semi-transparente negra */
+  z-index: 1; /* Asegura que esté detrás del contenido */
+}
+
+/* Aseguramos que el contenido del hero esté sobre el overlay */
+.heroContent {
+  position: relative;
+  z-index: 2; /* Mayor que el overlay */
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.heroContent h1 {
+  font-size: 3.8rem; /* Un poco más grande para impactar */
+  color: #ffffff; /* ¡Texto blanco para contraste! */
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para el texto */
+}
+
+.heroContent p {
+  font-size: 1.4rem; /* También más grande */
+  color: #e0f7fa; /* Un azul claro para el texto secundario */
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* El botón mantiene sus estilos */
+.ctaButton {
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada */
+}
+
+.ctaButton:hover {
+  background-color: #0056b3;
+  transform: translateY(-5px); /* Salto un poco más alto */
+}

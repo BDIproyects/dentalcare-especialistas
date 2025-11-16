@@ -1,0 +1,93 @@
+/* src/components/AppointmentForm.module.css */
+
+.formSection {
+  padding: 60px 0;
+  background-color: #333; /* Fondo oscuro para contrastar */
+  color: #f9f9f9;
+}
+
+.container {
+  max-width: 800px; /* Más angosto para un formulario */
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 columnas */
+  gap: 20px;
+}
+
+.formGroup {
+  text-align: left;
+}
+
+.formGroup label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #f0f0f0;
+}
+
+.formInput,
+.formTextarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-family: 'Lato', sans-serif;
+  border-radius: 8px;
+  border: 2px solid #888;
+  background-color: #555;
+  color: #ffffff;
+  box-sizing: border-box; /* Importante para que el padding no rompa el grid */
+}
+
+.formInput:focus,
+.formTextarea:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Hacemos que el mensaje ocupe las 2 columnas */
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.submitButton {
+  grid-column: 1 / -1; /* Ocupa todo el ancho */
+  background-color: #007bff; /* Mismo azul del Hero */
+  color: #ffffff;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.submitButton:hover {
+  background-color: #0056b3;
+}
+
+/* Adaptación móvil */
+@media (max-width: 768px) {
+  .form {
+    grid-template-columns: 1fr; /* 1 columna */
+  }
+}

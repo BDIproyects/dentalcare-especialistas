@@ -1,0 +1,38 @@
+/* src/components/Header.module.css */
+
+.header {
+  background-color: #ffffff; /* Fondo blanco para el header */
+  padding: 20px 0;
+  border-bottom: 2px solid #e0e0e0; /* Una línea sutil de separación */
+  width: 100%;
+}
+
+/* Usamos Flexbox para alinear logo y nav */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between; /* Logo a la izq, nav a la der */
+  align-items: center;
+}
+
+.logo h2 {
+  color: #0056b3; /* Un azul más oscuro y profesional para el logo */
+  font-size: 1.8rem;
+}
+
+.nav ul {
+  display: flex;
+  gap: 25px; /* Espacio entre los elementos del menú */
+}
+
+.nav a {
+  font-size: 1.1rem;
+  color: #333;
+  transition: color 0.3s ease; /* Transición suave al pasar el mouse */
+}
+
+.nav a:hover {
+  color: #007bff; /* Color de realce amigable */
+}

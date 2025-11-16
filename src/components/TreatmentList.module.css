@@ -1,0 +1,72 @@
+/* src/components/TreatmentList.module.css */
+
+.treatmentsSection {
+  padding: 60px 0; /* Espacio vertical para separar del Hero */
+  background-color: #f9f9f9; /* Fondo gris muy claro */
+}
+
+.container {
+  /* Usamos la clase global que centrará nuestro contenido */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #004d40; /* Mismo color verde/azul oscuro del Hero */
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  /* Creamos 3 columnas en desktop, 1 en móvil */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px; /* Espacio entre las tarjetas */
+}
+
+/* Estilo de cada tarjeta de tratamiento */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px; /* Bordes redondeados (amigable) */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Sombra sutil (profesional) */
+  padding: 30px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px); /* Efecto de "levantar" la tarjeta */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.cardIcon {
+  font-size: 3rem; /* Emoji grande */
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6; /* Texto legible */
+}
+
+/* Adaptación para tablets y móviles (Hacemos que sea flexible) */
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr; /* 1 columna en móvil */
+  }
+}

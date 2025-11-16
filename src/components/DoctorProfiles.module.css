@@ -1,0 +1,80 @@
+/* src/components/DoctorProfiles.module.css */
+
+.profilesSection {
+  padding: 60px 0;
+  /* Alternamos el color de fondo para separar secciones */
+  background-color: #ffffff; 
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #004d40;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 30px;
+}
+
+/* La tarjeta para cada doctor */
+.card {
+  text-align: center;
+  /* No necesitamos sombra aquí, será un diseño más plano y limpio */
+}
+
+.imageWrapper {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%; /* ¡La clave para la imagen circular! */
+  overflow: hidden; /* Esconde las esquinas de la imagen */
+  margin: 0 auto 20px auto; /* Centra el círculo */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  background-color: #f0f0f0; /* Color mientras carga la imagen */
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Asegura que la imagen cubra el círculo sin deformarse */
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1); /* Efecto de zoom sutil */
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #007bff; /* Color azul para la especialidad */
+  font-weight: 700;
+}
+
+/* Adaptación para tablets y móviles */
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px; /* Más espacio */
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
